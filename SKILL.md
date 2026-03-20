@@ -81,6 +81,8 @@ Output:
 
 Use for ambiguous, emotional, or weakly framed problems.
 
+Prefer to ask only the smallest set of questions needed to improve the user's reasoning. If the likely answers are obvious enough to proceed, state the hidden assumptions yourself and move forward.
+
 Output:
 
 - Real question
